@@ -1,2 +1,11 @@
 수정 방법
-Google Drive의 Kimlab/Kimlab_sub_web/kimlab_single_original.v1를 수정 > StatiCrypt로 다시 암호화해서 새 index.html을 생성 > GitHub 저장소에서 Add file → Upload files. 
+1. 기존 파일 백업
+2. 편집 및 구글 드라이브에 저장
+2. StatiCrypt로 다시 암호화해서 저장. 파일명은 index.html로 저장.
+4. Github 저장소에 업로드 (https://github.com/KimLabKHU/Kimlab_sub_web)
+
+Google drive README와 Github README에 수정 날짜, 수정 버전 및 수정한 사람 기록. 
+
+
+[수정 기록]
+26.12.18	v1	권아영
